@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/virensawant07/gitops-inventory
-  tag: 447b211c0e4f831af004d42832b1837bc95d3bc2
+  tag: 4db0478cba72877caa59dbb4172d1919f618a642
 replicas: 3
 networkPolicy:
   enabled: true
